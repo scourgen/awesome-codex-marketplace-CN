@@ -1,0 +1,32 @@
+{
+  "name": "mattpocock-skills-zh-cn",
+  "version": "0.1.0",
+  "description": "Chinese Matt Pocock engineering skills for Codex.",
+  "author": {
+    "name": "vinvcn"
+  },
+  "repository": "https://github.com/vinvcn/mattpocock-skills-zh-CN",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "engineering",
+    "chinese",
+    "matt-pocock"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Matt Pocock Skills zh-CN",
+    "shortDescription": "Chinese engineering workflow skills for Codex.",
+    "longDescription": "A local Codex plugin packaging the vinvcn/mattpocock-skills-zh-CN skill collection so it appears in the Plugins UI and can be managed as a plugin.",
+    "developerName": "vinvcn",
+    "category": "Productivity",
+    "capabilities": [
+      "Skills"
+    ],
+    "defaultPrompt": [
+      "Ask Matt which workflow skill fits this task.",
+      "Turn this plan into implementation tickets.",
+      "Review this code using the installed skill set."
+    ]
+  }
+}

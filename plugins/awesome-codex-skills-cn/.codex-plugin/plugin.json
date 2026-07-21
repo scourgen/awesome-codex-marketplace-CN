@@ -1,0 +1,35 @@
+{
+  "name": "awesome-codex-skills-cn",
+  "version": "0.1.0",
+  "description": "A Chinese Codex skill pack for practical software engineering workflows.",
+  "author": {
+    "name": "Awesome Codex Marketplace CN"
+  },
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "skills",
+    "chinese",
+    "software-engineering",
+    "workflow"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Awesome Codex Skills 中文版",
+    "shortDescription": "面向 Codex App 的中文工程工作流 skills",
+    "longDescription": "提供系统化调试、测试驱动开发、代码审查、交付验证、前端打磨、API 设计、数据库迁移、安全审查、交接文档等中文 Codex skills，帮助中文用户用更稳定的流程完成工程任务。",
+    "developerName": "Awesome Codex Marketplace CN",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "使用系统化调试流程定位这个失败的根因。",
+      "按中文实现计划把这个功能做完并验证。",
+      "在完成前检查验证证据和交付清单。"
+    ],
+    "brandColor": "#2563EB"
+  }
+}
